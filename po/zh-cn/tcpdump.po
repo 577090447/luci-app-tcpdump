@@ -1,26 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 msgid "Tcpdump"
 msgstr "Tcpdump 流量监控"
 
 msgid "Start network capture"
-msgstr "Tcpdump 流量监控"
+msgstr "开始网络捕获"
 
 msgid "Interface"
-msgstr "捕获指定的接口"
+msgstr "网络接口"
 
 msgid "seconds, packets"
-msgstr "捕获限制"
+msgstr "秒、数据包"
 
 msgid "Filter"
-msgstr "过滤"
+msgstr "过滤器"
 
 msgid "Actions"
 msgstr "操作"
 
 msgid "any"
-msgstr "所有"
+msgstr "所有接口"
 
 msgid "timeout, bytes, seconds"
-msgstr "超时, 字节, 秒"
+msgstr "超时、字节、秒"
 
 msgid "seconds"
 msgstr "秒"
@@ -53,10 +58,10 @@ msgid "Stop capture"
 msgstr "停止捕获"
 
 msgid "pcap file"
-msgstr ".pcap文件"
+msgstr "pcap 文件"
 
 msgid "filter file"
-msgstr ".filter文件"
+msgstr "过滤规则文件"
 
 msgid "Remove"
 msgstr "删除"
@@ -68,40 +73,40 @@ msgid "Download"
 msgstr "下载"
 
 msgid "Interface name is null or blank."
-msgstr "请指定要捕获的接口."
+msgstr "请指定要捕获的接口。"
 
 msgid "Interface does not exist or is not valid."
-msgstr "接口不存在或无效."
+msgstr "接口不存在或无效。"
 
 msgid "Capture length parameter must be a number."
-msgstr "捕获长度参数必须是数字."
+msgstr "捕获长度参数必须是数字。"
 
 msgid "Capture unit is null or blank."
-msgstr "捕获单位为空或空白."
+msgstr "捕获单位为空。"
 
 msgid "Capture unit must be Time(T) or packet(P)."
-msgstr "捕获单位必须是时间(T)或包(P)."
+msgstr "捕获单位必须是时间(T)或数据包(P)。"
 
 msgid "Previous capture is still ongoing!"
-msgstr "先前的捕获未停止!"
+msgstr "先前的捕获尚未停止！"
 
 msgid "Capture in progress.."
 msgstr "正在捕获..."
 
 msgid "Capture has been terminated"
-msgstr "捕获已被终止"
+msgstr "捕获已终止"
 
 msgid "There was not active capture!"
-msgstr "捕获活动未运行!"
+msgstr "没有正在运行的捕获任务！"
 
 msgid "Process seems to be dead, removing pid file!"
-msgstr "进程失去响应, 正在删除pid文件!"
+msgstr "进程已失去响应，正在删除 PID 文件..."
 
 msgid "No capture in progress"
 msgstr "没有正在进行的捕获"
 
 msgid "Could not retrieve captures."
-msgstr "无法检索捕获."
+msgstr "无法获取捕获列表。"
 
 msgid "There are no captures available yet."
-msgstr "目前没有可用的捕获."
+msgstr "暂无可用的捕获文件。"
