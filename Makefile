@@ -10,6 +10,7 @@ include $(TOPDIR)/rules.mk
 LUCI_TITLE:=LuCI support for tcpdump
 LUCI_DEPENDS:=+tcpdump
 LUCI_PKGARCH:=all
+LUCI_PO:=tcpdump
 PKG_NAME:=luci-app-tcpdump
 PKG_VERSION:=1.0
 PKG_RELEASE:=2
